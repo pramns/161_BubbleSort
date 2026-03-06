@@ -5,8 +5,8 @@ int a[20];
 int n;
 
 void input(){
-while (true)
-{
+  while (true)
+  {
   cout << "masukan panjang array : ";
   cin >> n;
 
@@ -19,4 +19,15 @@ while (true)
     cout << "error : Maksimal input array adalah 20\n";
   }
 }
+  cout<<endl;
+  cout<<"===================="<<endl;
+  cout<<"Masukan elemen Array"<<endl;
+  cout<<"===================="<<endl;
+
+  for(int i = 0; i < n;i++)
+  {
+    cout << "Masukan nilai ke - " << i + i << " : ";
+    cin >> a[i];
+  }
 }
+
